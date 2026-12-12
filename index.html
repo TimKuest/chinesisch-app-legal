@@ -1,16 +1,25 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chinesisch App – Datenschutz & Support</title>
+  <title>Privacy Policy & Support</title>
   <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 32px 20px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #0f172a;
-      color: #e2e8f0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.65;
     }
     .container {
@@ -18,81 +27,121 @@
       margin: 0 auto;
     }
     h1 {
-      color: #f8fafc;
-      font-size: 28px;
+      font-size: 2rem;
       margin-bottom: 6px;
     }
-    h2 {
-      color: #38bdf8;
-      font-size: 19px;
-      margin-top: 32px;
-      margin-bottom: 10px;
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 32px;
     }
     .card {
-      background-color: #1e293b;
+      background-color: var(--card);
+      border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px;
-      margin-top: 20px;
+      margin-bottom: 20px;
     }
-    .muted {
-      color: #94a3b8;
-      font-size: 14px;
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
     }
     a {
-      color: #38bdf8;
+      color: var(--accent);
       text-decoration: none;
     }
     a:hover {
       text-decoration: underline;
     }
-    hr {
-      border: none;
-      border-top: 1px solid #334155;
-      margin: 28px 0;
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 36px;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>Chinesisch App</h1>
-    <p class="muted">Datenschutzerklärung & Support · Privacy Policy & Support</p>
+    <h1>Privacy Policy & Support</h1>
+    <p class="updated">Last updated: December 2026</p>
 
     <div class="card">
-      <h2>Datenschutzerklärung (Deutsch)</h2>
+      <h2>1. Overview</h2>
       <p>
-        Der Schutz deiner Daten ist uns wichtig. Diese App ist als reine Offline-Lern-App
-        konzipiert und erhebt, speichert oder überträgt <strong>keinerlei personenbezogene Daten</strong>.
+        This Chinese vocabulary learning app is designed to work completely offline.
+        We respect your privacy: we do not collect, store, track, or share any personal data.
       </p>
-      <ul>
-        <li><strong>Lokale Speicherung:</strong> Dein Lernfortschritt (Wiederholungsintervalle) und deine App-Einstellungen werden ausschließlich lokal auf deinem Gerät gespeichert.</li>
-        <li><strong>Keine Accounts & kein Tracking:</strong> Es gibt keine Registrierung, keine Werbung, keine Analyse-Tools und keine Weitergabe von Daten an Dritte.</li>
-        <li><strong>Sprachausgabe:</strong> Die Aussprachefunktion nutzt ausschließlich die lokale System-Sprachausgabe deines Geräts.</li>
-        <li><strong>Daten löschen:</strong> Du kannst alle gespeicherten Lernstände jederzeit in den App-Einstellungen zurücksetzen oder durch Deinstallation der App vollständig entfernen.</li>
-      </ul>
-
-      <hr />
-
-      <h2>Privacy Policy (English)</h2>
-      <p>
-        We respect your privacy. This app is designed as a 100% offline study tool and
-        <strong>does not collect, store, or transmit any personal data</strong>.
-      </p>
-      <ul>
-        <li><strong>Local Storage Only:</strong> Your learning progress and app preferences are stored exclusively on your device.</li>
-        <li><strong>No Accounts or Tracking:</strong> There is no login, no advertising, no analytics SDK, and no data sharing with third parties.</li>
-        <li><strong>Audio Pronunciation:</strong> Speech output uses your device's built-in text-to-speech engine locally.</li>
-        <li><strong>Data Deletion:</strong> You can reset all progress anytime inside the app settings or delete all data by uninstalling the app.</li>
-      </ul>
-
-      <hr />
-
-      <h2>Support & Kontakt / Contact</h2>
-      <p>
-        Bei Fragen, Fehlermeldungen oder Feedback zur App erreichst du uns per E-Mail unter:<br />
-        <a href="mailto:tim.kuest@gmail.com">tim.kuest@gmail.com</a>
-      </p>
-      <p class="muted">Stand / Last updated: Dezember 2026</p>
     </div>
+
+    <div class="card">
+      <h2>2. Data Collection & Local Storage</h2>
+      <p>
+        The app does not require an account, login, or internet connection. All of your learning
+        progress, spaced repetition intervals, and app preferences are stored exclusively on your
+        device using local storage.
+      </p>
+      <ul>
+        <li>No personal information is collected.</li>
+        <li>No analytics, tracking SDKs, or advertising networks are used.</li>
+        <li>No data is transmitted to external servers or third parties.</li>
+      </ul>
+      <p>
+        You can delete all locally stored learning progress at any time via
+        <strong>Settings → Reset Progress</strong>, or by uninstalling the app.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>3. Audio & Speech Synthesis</h2>
+      <p>
+        The pronunciation feature ("Listen") uses your device's built-in text-to-speech engine
+        locally to pronounce Chinese words and example sentences. No audio data is recorded or
+        sent to any server.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Because this app does not collect any personal information from any user, it is safe
+        for learners of all ages.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        If future updates introduce new features that affect privacy, this Privacy Policy will
+        be updated accordingly on this page.
+      </p>
+    </div>
+
+    <div class="card" id="support">
+      <h2>6. Support & Contact</h2>
+      <p>
+        If you have any questions, feedback, or need assistance with the app, please contact the
+        developer directly via email:
+      </p>
+      <p>
+        <strong>Developer:</strong> Tim Küst<br />
+        <strong>Email:</strong> <a href="mailto:tim.kuest@gmail.com">tim.kuest@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 Tim Küst. All rights reserved.
+    </footer>
   </div>
 </body>
 </html>
